@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "SS",
+    "SS"
+  ],
+  "key": {
+    "S": { "item": "minecraft:stick" }
+  },
+  "result": { "item": "minecraft:crafting_table", "count": 1 }
+}
